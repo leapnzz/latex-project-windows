@@ -1,0 +1,23 @@
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,french]{babel}
+\usepackage{csquotes}
+\usepackage{amsmath,amssymb,siunitx}
+\sisetup{locale=FR,detect-all=true}
+\usepackage{graphicx,booktabs,microtype,xcolor}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+
+\usepackage[
+  backend=biber,
+  style=authoryear,
+  maxcitenames=2,
+  maxbibnames=99,
+  natbib=true
+]{biblatex}
+\addbibresource{../bib/references.bib}
+
+% Macros
+\newcommand{\mc}{Monte Carlo}
+\graphicspath{{../figures/}{../figures/svg/}{../figures/raster/}}

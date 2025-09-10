@@ -1,0 +1,29 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{../common/preamble}
+
+\title{Titre de l'article}
+\author{Léa Penazzi et al.}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Résumé court : objectif, méthode, résultats.
+\end{abstract}
+
+\section{Introduction}
+Texte avec citation \citep{sample2024}.
+
+\section{Méthodes}
+Description des méthodes (\mc{}, couplage conduction--rayonnement…).
+
+\section{Résultats}
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=.6\linewidth]{example-image-a}
+  \caption{Exemple de figure.}
+\end{figure}
+
+\printbibliography
+\end{document}

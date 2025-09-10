@@ -1,0 +1,23 @@
+# Répertoire de compilation
+build/
+
+# Fichiers temporaires LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.run.xml
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+*.vrb
+*.out
+*.xdv
+
+# Fichiers système inutiles
+.DS_Store
+Thumbs.db
